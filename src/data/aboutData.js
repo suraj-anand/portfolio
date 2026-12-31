@@ -13,7 +13,7 @@ export const IMPACT_METRICS = [
   {
     value: '~80%',
     label: 'Incident Reduction',
-    sub: 'Root-cause analysis at Amazon',
+    sub: 'Root-cause analysis',
   },
 ]
 
